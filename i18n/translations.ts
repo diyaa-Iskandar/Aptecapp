@@ -16,7 +16,7 @@ export const translations = {
     // Roles
     roleAdmin: 'مدير مالي',
     roleEngineer: 'مهندس مشروعات',
-    roleTechnician: 'فني تركيبات',
+    roleTechnician: 'مساعد',
     
     // General
     currency: 'ج.م',
