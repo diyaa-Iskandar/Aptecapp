@@ -57,7 +57,7 @@ const LoginPage: React.FC = () => {
           {/* Left Side: Branding */}
           <div className="w-full lg:w-1/2 text-center lg:text-start lg:pl-20 mt-10 lg:mt-0">
               <div className="w-24 h-24 bg-white/5 backdrop-blur-xl rounded-3xl border border-white/10 shadow-2xl flex items-center justify-center mx-auto lg:mx-0 mb-8 lg:mb-10 animate-scale-in group">
-                  <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Aptec Logo" className="w-16 h-16 object-contain drop-shadow-lg group-hover:scale-110 transition-transform duration-500" />
+                  <img src="https://i.ibb.co/G33Sjw1K/Untitled-1.png" alt="Aptec Logo" className="w-16 h-16 object-contain drop-shadow-lg group-hover:scale-110 transition-transform duration-500" />
               </div>
               <h1 className="text-5xl lg:text-7xl font-black text-white mb-6 tracking-tight drop-shadow-lg animate-slide-up">
                   Aptec <br/>

@@ -64,7 +64,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ activeTab, setActiveTab, isMob
             <div className="relative">
                 <div className="absolute inset-0 bg-emerald-400 blur-xl opacity-30 group-hover:opacity-50 transition-opacity rounded-full"></div>
                 {/* Updated Logo Placeholder for Green Energy */}
-                <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Aptec" className="w-10 h-10 object-contain relative z-10 drop-shadow-sm transition-transform group-hover:rotate-12 duration-500" />
+                <img src="https://i.ibb.co/G33Sjw1K/Untitled-1.png" alt="Aptec" className="w-10 h-10 object-contain relative z-10 drop-shadow-sm transition-transform group-hover:rotate-12 duration-500" />
             </div>
             <div>
                 <h1 className="text-2xl font-black text-zinc-800 dark:text-white tracking-tighter leading-none">Aptec</h1>
